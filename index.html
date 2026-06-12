@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thông tin Căn cước công dân</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+.header{
+    background:#0094ff;
+    color:white;
+    text-align:center;
+    padding:22px 15px;
+    font-size:32px;
+    font-weight:600;
+}
+
+.card{
+    width:90%;
+    max-width:760px;
+    margin:30px auto;
+    background:white;
+    border-radius:30px;
+    padding:35px;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+    position:relative;
+    overflow:hidden;
+}
+
+.card::after{
+    content:"";
+    position:absolute;
+    right:-60px;
+    bottom:-60px;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    background:rgba(0,180,255,.08);
+}
+
+.label{
+    color:#888;
+    font-size:18px;
+    margin-bottom:6px;
+}
+
+.value{
+    font-size:24px;
+    color:#111;
+    margin-bottom:30px;
+}
+
+.row{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.col{
+    flex:1;
+}
+
+.note{
+    width:90%;
+    max-width:760px;
+    margin:20px auto;
+    color:#666;
+    font-size:18px;
+    line-height:1.5;
+}
+
+.share-btn{
+    width:90%;
+    max-width:760px;
+    margin:40px auto;
+    background:#006dff;
+    color:white;
+    border:none;
+    border-radius:40px;
+    padding:22px;
+    font-size:24px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    Thông tin Căn cước công dân
+</div>
+
+<div class="card">
+
+    <div class="label">Số CCCD</div>
+    <div class="value">0542 1100 1533</div>
+
+    <div class="label">Họ và tên</div>
+    <div class="value">Võ Trần Hoàng Tâm</div>
+
+    <div class="row">
+        <div class="col">
+            <div class="label">Giới tính</div>
+            <div class="value">Nam</div>
+        </div>
+
+        <div class="col">
+            <div class="label">Ngày sinh</div>
+            <div class="value">29/03/2010</div>
+        </div>
+    </div>
+
+    <div class="label">Nơi thường trú</div>
+    <div class="value">
+        Khu Phố Chí Đức, Chí Thạnh, Tuy An, Phú Yên
+    </div>
+
+    <div class="label">Ngày cấp CCCD</div>
+    <div class="value">05/12/2024</div>
+
+</div>
+
+<div class="note">
+    Thông tin này được lấy từ mã QR trên CCCD,
+    hệ thống không chịu trách nhiệm về tính xác thực.
+</div>
+
+<button class="share-btn">
+    Chia sẻ
+</button>
+
+</body>
+</html>
